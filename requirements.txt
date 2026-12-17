@@ -1,0 +1,10 @@
+numpy
+pandas
+scikit-learn>=1.3
+scikit-image>=0.21
+opencv-python-headless
+matplotlib
+joblib
+torch==2.5.1
+torchvision==0.20.1
+tabulate
